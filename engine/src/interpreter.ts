@@ -271,8 +271,14 @@ export function execStmt(stmt: Stmt, ctx: RuntimeContext, locals: Locals): Behav
       throw new ContinueSignal();
     case "set-prop": {
       const entity = entityId(evalExpr(stmt.entity, ctx, locals), "set-prop");
-      assertSafeKey(entity);
-      assertSafeKey(stmt.prop);
+      // Inline (not assertSafeKey) so the guard is visible at the assignment:
+      // CodeQL js/prototype-polluting-assignment does not see through the helper.
+      if (
+        entity === "__proto__" || entity === "constructor" || entity === "prototype" ||
+        stmt.prop === "__proto__" || stmt.prop === "constructor" || stmt.prop === "prototype"
+      ) {
+        throw new Error(`unsafe property key: ${entity}.${stmt.prop}`);
+      }
       (ctx.state.properties[entity] ??= {})[stmt.prop] = evalExpr(stmt.value, ctx, locals);
       return entity; // ZIL PUTP returns its first argument.
     }
