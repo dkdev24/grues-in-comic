@@ -25,9 +25,9 @@ rendering technology. Game logic never becomes browser-specific.
 | `docs/adr/` | Read before changing what one governs. | Binding decisions. Amend the ADR, never a discussion document. |
 | `docs/README.md` | Read when looking for a document, or before adding one. | The index of `docs/`: which files are specifications, which are working documents, and which are history (`docs/archive/` — superseded, never cite it as current). |
 
-**Versioning:** `0.x.y` while pre-public — patch for small changes, minor for new subsystems.
-**`1.0.0` is reserved for public launch** (repo goes public + website ships). Do not bump into `1.x`
-before then.
+**Versioning:** `0.x.y` until the M6 release — patch for small changes, minor for new subsystems.
+**`1.0.0` is reserved for the M6 release** (repo public since 2026-10-31; remaining steps in
+`docs/DEVELOPMENT_PLAN.md` §6). Do not bump into `1.x` before then.
 
 ## Workflow
 

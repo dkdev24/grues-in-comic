@@ -23,7 +23,7 @@ browser-native comic adventure via an IR the engine executes. **M1–M5 ✅** (p
 (this session ran everything on Windows — pixel hashes untouched, see below).
 
 ## Last Session — Dependabot PR #2 merged (2026-11-12)
-PR #2 (dependabot): engine vitest `^3.0.0` → `^4.1.11`, aligned to `^4.1.12` per Daniel's call (importer/ir/web already on `^4.1.12`); bump commit `3911926` pushed to the PR branch, squash-merged as `ce33574`. Verified on 4.1.12: engine tests 12 files / 149 pass, typecheck clean. Closes Dependabot alert #1 (vitest, medium). Pushed = production deploy; live site not re-verified. (Previous session's Dependabot + code scanning work is in WORKLOG.)
+PR #2 (dependabot): engine vitest `^3.0.0` → `^4.1.11`, aligned to `^4.1.12` per Daniel's call (importer/ir/web already on `^4.1.12`); bump commit `3911926` pushed to the PR branch, squash-merged as `ce33574`. Verified on 4.1.12: engine tests 12 files / 149 pass, typecheck clean. Closes Dependabot alert #1 (vitest, medium). Pushed = production deploy; live site not re-verified. (Previous session's Dependabot + code scanning work is in WORKLOG.) 2026-12-23 (basecamp prompt audit, docs only, no version bump): `AGENTS.md` ties `1.0.0` to the M6 release instead of the public launch.
 
 ## Next Actions
 1. **Render-check v0.33.7 items 1–2 on macOS** — never visually confirmed (shipped from Windows).
